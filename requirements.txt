@@ -1,0 +1,9 @@
+Flask==3.0.3
+Werkzeug==3.0.3
+requests==2.33.0
+urllib3==2.6.3
+charset_normalizer==3.4.6
+beautifulsoup4==4.12.3
+openpyxl==3.1.5
+gunicorn==22.0.0
+reportlab==4.2.2
